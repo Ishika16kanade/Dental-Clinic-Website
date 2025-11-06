@@ -16,7 +16,7 @@ import Feedback from "./pages/Feedback";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter className="overflow-x-hidden">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -28,7 +28,7 @@ export default function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/verify-otp" element={<VerifyOtp />} />
         <Route path="/book-appointment" element={
-          <ProtectedRoute><BookAppointment /></ProtectedRoute>
+         <BookAppointment />
         } />
         <Route path="/feedback" element={
           <ProtectedRoute><Feedback /></ProtectedRoute>

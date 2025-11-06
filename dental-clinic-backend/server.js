@@ -19,12 +19,13 @@ connectDB();
 
 const app = express();
 app.use(cors({
-  origin: FRONTEND_URL, 
+  origin: process.env.FRONTEND_URL, 
   credentials: true
 }));
 app.use(express.json());
 
 // Routes
+app.use("/api/auth", userRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/doctors", doctorRoutes);
 app.use("/api/appointments", appointmentRoutes);

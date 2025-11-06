@@ -4,7 +4,10 @@
   padding: 2rem;
   text-align: center;
 }
-
+html,
+body {
+  overflow-x: hidden;
+}
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -16,6 +19,16 @@
 }
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
+}
+/* Hide scrollbar for Chrome, Safari, and Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge, and Firefox */
+body {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
 }
 
 @keyframes logo-spin {
